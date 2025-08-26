@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "957569093961",
+    "project_id": "mockapplication-cce5c",
+    "storage_bucket": "mockapplication-cce5c.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:957569093961:android:1db37ea81ce66d312c0a98",
+        "android_client_info": {
+          "package_name": "com.mypracticeapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBCfyCTss11V1fS-HTAICspBFcR3y4ZkJQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
